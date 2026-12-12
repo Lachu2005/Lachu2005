@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:ffafcc,100:cdb4db&height=210&section=header&text=Hi,%20I'm%20Lisa&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20@%20Monash&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Lisa. Software Engineering at Monash" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc8dd,50:ffafcc,100:cdb4db&height=210&section=header&text=Hi,%20I'm%20Lisa&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20@%20Monash&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Lakshmi. Software Engineering at Monash" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=D6639A&center=true&vCenter=true&width=600&lines=I+like+building+things+with+code;iOS+%C2%B7+Web+%C2%B7+a+little+cybersecurity;Looking+for+software+engineering+internships" alt="I like building things with code" />
 
